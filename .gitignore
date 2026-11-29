@@ -1,0 +1,24 @@
+# Game dumps & generated binaries (not tracked)
+jogo_wup/
+decriptado/
+patch/
+dist/
+*.zip
+
+# Intermediate / regenerable workflow artifacts
+traducao/work/batches.json
+traducao/work/untranslated_remaining.json
+traducao/work/*.tmp
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
